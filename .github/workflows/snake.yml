@@ -1,6 +1,6 @@
 # 🐍 Draws a snake that eats your GitHub contribution graph, in a loop.
 # Save this file in your profile repo (KumarVivekPathak/KumarVivekPathak) at:
-#   .github/workflows/snake.yml
+  # .github/workflows/
 
 name: Generate Snake
 
